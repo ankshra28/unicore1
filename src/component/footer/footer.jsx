@@ -5,6 +5,11 @@ import {Link } from 'react-router-dom';
 import SocialContact from '../contect card/contact-card';
 import styles from './footer.module.css';
 
+
+// import { Link } from "react-router-dom";
+
+
+
 function Footer(){
     return ( 
         <>
@@ -39,6 +44,7 @@ function Footer(){
                             <Link to="/blog"><li>Blog</li></Link>
                             
                             <Link to="/contact" ><li>Contact Us</li></Link>
+                          
                         </ul>
                     </div>
                     

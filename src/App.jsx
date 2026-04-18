@@ -13,6 +13,7 @@ import Home from "./pages/home/home";
 import Features from "./pages/features/features";
 import About from "./pages/about/about";
 import Contact from "./pages/contact/contact";
+
 import ComingSoon from "./pages/comingSoon/ComingSoon";
 
 // Auth
@@ -56,6 +57,8 @@ import Subjects from "./pages/Dashboard/HoD/subjcts/subjcts";
 // Others
 import Student from "./pages/Dashboard/student/dashboard/dashboard";
 import Teacher from "./pages/Dashboard/teacher/dashboard/dashboard";
+import Classes from "./pages/Dashboard/component/Classes/Classes"
+import Teachersubject from "./pages/Dashboard/component/Teachersubjects/teachersubject";
 
 // ---------------- PROTECTED ROUTE ----------------
 function ProtectedRoute({ allowedRoles }) {
@@ -91,6 +94,7 @@ function AppRoutes() {
           }
         />
         <Route path="about" element={<About />} />
+
         <Route path="contact" element={<Contact />} />
         <Route path="features" element={<Features />} />
       </Route>
@@ -190,6 +194,8 @@ function AppRoutes() {
           {/* <Route path="JoinRequests" element={<JoinRequests type="requests" />} /> */}
           <Route path="settings" element={<SettingsPage />} />
           <Route path="attendance" element={<Attendance />} />
+          <Route path="Classes"  element={<Classes/>}/>
+          <Route path="teachersubject" element={<Teachersubject/>}/>
         </Route>
       </Route>
 
@@ -227,5 +233,6 @@ function App() {
     </AuthProvider>
   );
 }
+
 
 export default App;
